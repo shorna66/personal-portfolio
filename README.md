@@ -2,7 +2,7 @@
 
 My personal portfolio website. It shows my projects, experience, skills and contact links in one responsive page.
 
-**Live site:** https://shorna66.github.io/Personal-Portfolio/
+**Live site:** https://shorna66.github.io/personal-portfolio/
 
 ## About me
 
